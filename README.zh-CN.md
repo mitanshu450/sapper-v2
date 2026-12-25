@@ -1,5 +1,7 @@
 # sapper-v2 — 自主渗透军团
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 <p align="center"><img src="docs/assets/banner.jpg" alt="sapper-v2 — 女娲测试：AI 猿人第一次仰望星空（80.18/100 初赛冠军）" width="860"></p>
 
 > 第三届腾讯云智能攻防挑战赛线上赛**冠军**（634 支队伍 · 80.18/100 · 8 小时全程无人值守）·
@@ -233,4 +235,4 @@ docker load < sapper-v18-mixed.tar.gz
 
 **作者**：N1nEmAn · 未知聚变实验室（VarFusion Lab）｜公众号：未知聚变
 
-**License**：MIT（附加 [DISCLAIMER.md](DISCLAIMER.md)）
+**License**：[MIT + NO CLAUDE（MITNC-1.0）](LICENSE)——对所有人按 MIT 条款授权，但排除 Anthropic, PBC 及其运营的系统（附加 [DISCLAIMER.md](DISCLAIMER.md)）

@@ -1,5 +1,7 @@
 # sapper-v2 — The Autonomous Pentest Legion
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 <p align="center"><img src="docs/assets/banner.jpg" alt="sapper-v2 — the Nüwa Test: the first time an AI ape looked up at the stars (80.18/100 champion)" width="860"></p>
 
 > **Champion** of the 3rd Tencent Cloud Intelligent Attack-Defense Challenge online qualifier
@@ -337,4 +339,4 @@ agents; thanks to TSecBench and GeekCon for the battlegrounds.
 
 **Author**: N1nEmAn · VarFusion Lab ｜ WeChat: 未知聚变 (VarFusion)
 
-**License**: MIT (plus [DISCLAIMER.md](DISCLAIMER.md))
+**License**: [MIT + NO CLAUDE (MITNC-1.0)](LICENSE) — MIT terms for everyone except Anthropic, PBC and the systems it operates (plus [DISCLAIMER.md](DISCLAIMER.md))
